@@ -16,10 +16,9 @@
 
 ## ✧ About Me
 
-I explore systems from the inside out —
-understanding how they work, why they break,
-and how to rebuild them cleaner, faster, and smarter.
-
+18 y.o.
+France, Paris
+Designer and Lua Engineer
 * ⚙️ Low-level development in C++
 * 🔍 Reverse engineering & analysis
 * 🎨 Clean and functional UI/UX design
